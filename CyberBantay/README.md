@@ -115,13 +115,5 @@ Each halimaw has one defense that weakens it and one correct fix.
 **Potential enhancements:**
 1. Full graphical interface with buttons, pictures and a real-time clock
 2. More places to defend (canteen, library, org office)
-3. AES encryption for harder messages
-4. High-score table
+3. High-score table
 
-## LICENSE
-
-Free for educational and demonstration purposes.
-
-## PICTURE CREDITS
-
-The halimaw pictures in `src/main/resources/cyberbantay/halimaw/` (tikbalang, kapre, manananggal, mangkukulam, sigbin, duwende) are artworks and photos by other people, found online, and are used here only for a class project. Credit the original artists, or replace the pictures with your own drawings, before sharing or publishing the game. If a picture file is missing, the game shows a simple built-in drawing instead.
